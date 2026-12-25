@@ -1,0 +1,15 @@
+{
+  "name": "orbitpay-agent",
+  "version": "0.1.0",
+  "description": "x402-style pay-per-call API payments for AI agents, settled in XLM on Stellar, gated by an enforceable spending policy.",
+  "type": "module",
+  "scripts": {
+    "demo": "node demo.mjs",
+    "test": "node --test"
+  },
+  "keywords": ["stellar", "x402", "agent-payments", "soroban"],
+  "license": "MIT",
+  "dependencies": {
+    "@stellar/stellar-sdk": "^17.5.0"
+  }
+}
